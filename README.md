@@ -1,12 +1,14 @@
 <p align="center"><img src="companion.svg" width="88" height="88" alt="Calix Companion"></p>
 <h1 align="center">Calix Companion</h1>
-<p align="center">별빛 과수원 · 소꿉집 · 추억 서랍</p>
+<p align="center">메인 스토리 · 별빛 과수원 · 소꿉집 · 추억 서랍</p>
 <p align="center"><a href="https://github.com/luttechan/Calix-Companion/releases/latest"><strong>Windows용 설치 파일</strong></a>　·　<a href="https://github.com/luttechan/Calix/releases/tag/v2.0.0-beta.3">Calix Aurora</a></p>
 
 ## 1.0.3
 
 Windows 10·11 x64에서 Calix Aurora 2.0.0 Beta 3 이상과 함께 사용합니다. 설치 후 Aurora에서 어시스턴트를 선택하세요. 기존 1.0.2 위에 설치할 수 있습니다.
 
+- 메인 스토리 EP.01 삽화 32장 · 클로네 「이번 학기부터는 진짜로」와 가나 「아침에 일어나는 방법」
+- EP.02~20 공개 예정. 가나 편은 해당 캐릭터를 해금한 프로필에서 열립니다.
 - 어시스턴트 세 명의 대기, 걷기, 인사, 돌보기, 선물, 볼 반응과 축하 동작 240컷
 - 메뉴 효과음 68종과 장면별 효과음 97종
 - 졸업식과 추억 서랍의 그림 및 음향
