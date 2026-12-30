@@ -1,0 +1,9 @@
+build/
+__pycache__/
+*.py[cod]
+*.key
+*.pfx
+*.pem
+*.dpapi
+*.exe
+.env*
