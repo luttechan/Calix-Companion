@@ -7,8 +7,10 @@
 
 | 사용 중인 Aurora | Companion 다운로드 |
 | --- | --- |
-| 2.0.0 Beta 3 이상 | [1.0.3](https://github.com/luttechan/Calix-Companion/releases/tag/v1.0.3) |
+| 2.0.0 Beta 3 이상 | [1.0.4](https://github.com/luttechan/Calix-Companion/releases/tag/v1.0.4) |
 | 1.10.7 | [1.0.2](https://github.com/luttechan/Calix/releases/tag/companion-v1.0.2) |
+
+소꿉집 합성과 별 강화 효과음은 [Aurora 2.0.2](https://github.com/luttechan/Calix/releases/tag/v2.0.2)부터 들을 수 있습니다.
 
 설치 후 Aurora에서 어시스턴트를 선택합니다. Aurora의 **업데이트 확인**에서 Companion 새 버전도 확인할 수 있습니다.
 

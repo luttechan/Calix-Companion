@@ -12,7 +12,7 @@ from cryptography.hazmat.primitives import hashes, serialization
 from cryptography.hazmat.primitives.asymmetric import ec, utils
 
 ROOT = Path(__file__).resolve().parent
-VERSION = "1.0.3"
+VERSION = "1.0.4"
 PRODUCT = "Calix Companion"
 NAME = f"Calix-Companion-{VERSION}-Setup-x64.exe"
 ASSET = re.compile(r"orchard-(?:companion|memo|genesis|film)-[A-Za-z0-9_-]{1,144}\.(?:webp|png|json|mp3)")
